@@ -1,4 +1,4 @@
-# 🍔 Kiosk Application
+#  Kiosk Application
 
 This project is a **kiosk ordering application built with Flutter**.  
 It works similarly to self-service screens in restaurants like McDonald’s or Burger King.  
@@ -6,18 +6,18 @@ Users can **browse food and drinks**, **add them to the cart**, and proceed to t
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 📱 **Flutter-based**: Runs on Android and iOS  
-- 🍟 **Category-based menu**: Foods (burgers, döner kebab, fries) and drinks (cola, fanta, water, tea, etc.)  
-- 🛒 **Cart management**: Add, remove, and update product quantities  
-- 💳 **Checkout screen**: Order confirmation and payment step  
-- ✅ **Order completion screen**  
-- 🎨 **User-friendly interface**: Modern design with product images and a customized theme
+-  **Flutter-based**: Runs on Android and iOS  
+-  **Category-based menu**: Foods (burgers, döner kebab, fries) and drinks (cola, fanta, water, tea, etc.)  
+-  **Cart management**: Add, remove, and update product quantities  
+-  **Checkout screen**: Order confirmation and payment step  
+-  **Order completion screen**  
+-  **User-friendly interface**: Modern design with product images and a customized theme
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```plaintext
 kiosk_app/
@@ -44,7 +44,7 @@ kiosk_app/
 
 
 
-## 🖼️ Example Screens
+##  Example Screens
 
 - **Home screen**: Welcome message, large hero image, and "Start Order" button  
 - **Menu screen**: Food and drinks tabs, product cards with images, add buttons  
